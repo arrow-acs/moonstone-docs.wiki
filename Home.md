@@ -10,7 +10,7 @@ ssl://your-vm-ip:8833
 tcp://your-vm-ip:1883
 
 ### MQTT username
-<<vhost>>:<<gatewayHid>>
+\<vhost\>:\<gatewayHid\>
 Example:
 /pegasus:234e48699a003eba1cff4edb1a0416eaafbd2781
 
