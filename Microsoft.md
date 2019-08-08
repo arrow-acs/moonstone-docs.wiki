@@ -1,16 +1,21 @@
-# Azure IoT Hub
-
 This guide provides step-by-step instructions for configuring Moonstone to use Microsoft Azure IoT. The IoT Cloud Platform configuration is a global configuration that will affect all gateways and devices.
+
+![](https://github.com/arrow-acs/moonstone-docs/blob/master/kronos/azure-integration.png?raw=true)
  
 # Requirements
 * Azure Account
 * Moonstone
 
-Azure - Moonstone
+Azure value - Moonstone value
+
 Hostname - Host Name
+
 Policy Name - Access Key Name
+
 Primary Key - Access Key
+
 Event Hub-compatible name - Event Hub Name
+
 Event Hub-compatible endpoint - Event Hub Endpoint
 
 Follow the steps below to complete the Azure IoT Hub table.
