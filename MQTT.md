@@ -1,4 +1,4 @@
-There are many MQTT client libraries in different programming languages available. Check out this list . You will need the following information to connect to the server and start sending data
+There are many MQTT client libraries in different programming languages available. You will need the following information to connect to the server and start sending data
 * Server Host / Port
 * API Key
 * Gateway HID
