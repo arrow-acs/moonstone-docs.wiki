@@ -6,9 +6,9 @@ To stream telemetry for a specific device or a group of devices, you can use Web
 > Disable Live Telemetry Streaming when you are not using AMQP to consume live telemetry streaming in your application.
 
 First you need to turn on this feature in the Moonstone Kronos Portal Configuration section.
-Navigate to CONFIGURATION -> Settings -> Provision Application
+Navigate to **CONFIGURATION** -> **Settings** -> **Provision Application**
  
-1. Check "Live Telemetry Streaming"
+1. Check "**Live Telemetry Streaming**"
 1. Set how long the telemetry would stay in the queue waiting for retrieval. When data is expired without client retrieval, they would be removed from the queue.
 The queue can be accessed via AMQP protocol (https://www.amqp.org ). You need the following connection information
 * Host: your-vm-ip
