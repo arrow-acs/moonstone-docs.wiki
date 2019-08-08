@@ -1,4 +1,4 @@
-Step-by-step guide for connecting your Moonstone to IBM Watson IoT Platform.
+Step-by-step guide for connecting your Moonstone to IBM Watson IoT Platform. The IoT Cloud Platform configuration is a global configuration that will affect all gateways and devices.
 
 ![](https://github.com/arrow-acs/moonstone-docs/blob/master/kronos/amazon-integration.png?raw=true)
  
