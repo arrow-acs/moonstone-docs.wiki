@@ -1,4 +1,4 @@
-# IBM Watson IoT Platform
+![](https://github.com/arrow-acs/moonstone-docs/blob/master/kronos/ibm-integration.png)
 
 Step-by-step guide for connecting your Moonstone to IBM Watson IoT Platform.
  
