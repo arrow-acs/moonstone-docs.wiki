@@ -1,7 +1,8 @@
 # AMQP
 To stream telemetry for a specific device or a group of devices, you can use WebSockets. This procedure is for streaming all telemetry of an entire application instance to an external application for data processing. For cloud to cloud integrations.
 
-> ### Live Telemetry Streaming
+## Live Telemetry Streaming
+
 > Disable Live Telemetry Streaming when you are not using AMQP to consume live telemetry streaming in your application.
 
 First you need to turn on this feature in the Arrow Connect Portal Configuration section.
