@@ -7,6 +7,7 @@ There are many MQTT client libraries in different programming languages availabl
 
 ## Example of MQTT server host
 ssl://your-vm-ip:8833
+
 tcp://your-vm-ip:1883
 
 ### MQTT username
