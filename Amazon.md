@@ -7,11 +7,11 @@ This guide provides the settings for connecting Moonstone to AWS.
 
 ### From the Moonstone Kronos portal complete the IoT Configuration form
 
-1. Log into the Kronos portal
-2. Click Configuration
-3. Next click Settings
-4. Click IoT Configuration
-5. Select Amazon
+Log into the Kronos portal
+Click **Configuration**
+Next click **Settings**
+Click **IoT Configuration**
+Select **Amazon**
 
 ### Enter the Configuration settings (Use the links below if you need help finding the required values)
 
