@@ -14,7 +14,7 @@ Next click **Settings**
 Click **IoT Configuration**
 Select **Amazon**
 
-### Enter the Configuration settings (Use the links below if you need help finding the required values)
+Enter the Configuration settings (Use the links below if you need help finding the required values)
 
 Region - Region
 
