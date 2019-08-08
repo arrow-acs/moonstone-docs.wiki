@@ -11,7 +11,7 @@ Navigate to CONFIGURATION -> Settings -> Provision Application
 1. Check "Live Telemetry Streaming"
 1. Set how long the telemetry would stay in the queue waiting for retrieval. When data is expired without client retrieval, they would be removed from the queue.
 The queue can be accessed via AMQP protocol (https://www.amqp.org ). You need the following connection information
-* Host: your-server-ip
+* Host: your-vm-ip
 * Port: 5672
 * Username: \<GatewayHid\>
 * Password: \<API key\>
