@@ -1,5 +1,3 @@
-# AWS
-
 ![](https://github.com/arrow-acs/moonstone-docs/blob/master/kronos/amazon-integration.png)
 
 This guide provides the settings for connecting Moonstone to AWS.
