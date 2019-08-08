@@ -1,4 +1,3 @@
-# AMQP
 To stream telemetry for a specific device or a group of devices, you can use WebSockets. This procedure is for streaming all telemetry of an entire application instance to an external application for data processing. For cloud to cloud integrations.
 
 ## Live Telemetry Streaming
