@@ -75,5 +75,5 @@ Example of a document
 	"b|valid" : "true",
 	"d|expiredDate" : "09/01/2016",
 	"i2|dimension" : "1920|1080",
-	"f3|3dCoords" : "23.3|24.2|83.1",
+	"f3|3dCoords" : "23.3|24.2|83.1"
 }
