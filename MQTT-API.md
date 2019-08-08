@@ -50,9 +50,10 @@ Data Type - Description
 
 s string
 
-f floating point
+f - floating point
 
 b - boolean
+
 d - date
 
 dt - date and time
