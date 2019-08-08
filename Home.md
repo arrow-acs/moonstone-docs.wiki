@@ -6,8 +6,8 @@ There are many MQTT client libraries in different programming languages availabl
 * Device HID
 
 ## Example of MQTT server host
-* ssl://mqtt-<zone>.arrowconnect.io:8833
-* tcp://mqtt-<zone>.arrowconnect.io:1883
+* ssl://<ip address>:8833
+* tcp://<ip address>:1883
 
 ### MQTT username
 <vhost>:<gatewayHid>
