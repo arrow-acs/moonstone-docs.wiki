@@ -49,15 +49,24 @@ Currently the API supports the following data type values
 Data Type - Description
 
 s string
+
 f floating point
+
 b - boolean
 d - date
+
 dt - date and time
+
 i2 - 2-tuple of integer values delimited by | (pipe) character
+
 i3 - 3-tuple of integer values delimited by | (pipe) character
+
 f2 - 2-tuple of floating point values delimited by | (pipe) character
+
 f3 - 3-tuple of floating point values delimited by | (pipe) character
+
 bi - binary value
+
 _ reserved for system properties
 
 The raw values of the telemetry need to be converted to STRING format. For binary data type,
