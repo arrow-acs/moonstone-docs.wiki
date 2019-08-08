@@ -1,6 +1,6 @@
-![](https://github.com/arrow-acs/moonstone-docs/blob/master/kronos/amazon-integration.png)
+This guide provides the settings for connecting Moonstone to AWS. The IoT Cloud Platform configuration is a global configuration that will affect all gateways and devices.
 
-This guide provides the settings for connecting Moonstone to AWS.
+![](https://github.com/arrow-acs/moonstone-docs/blob/master/kronos/amazon-integration.png)
  
 ## Requirements
 * AWS Account
