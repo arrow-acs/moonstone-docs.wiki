@@ -5,7 +5,7 @@ To stream telemetry for a specific device or a group of devices, you can use Web
 
 > Disable Live Telemetry Streaming when you are not using AMQP to consume live telemetry streaming in your application.
 
-First you need to turn on this feature in the Arrow Connect Portal Configuration section.
+First you need to turn on this feature in the Moonstone Kronos Portal Configuration section.
 Navigate to CONFIGURATION -> Settings -> Provision Application
  
 1. Check "Live Telemetry Streaming"
