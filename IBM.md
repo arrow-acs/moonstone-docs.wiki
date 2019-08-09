@@ -1,6 +1,6 @@
 Step-by-step guide for connecting your Moonstone to IBM Watson IoT Platform. The IoT Cloud Platform configuration is a global configuration that will affect all gateways and devices.
 
-![](https://github.com/arrow-acs/moonstone-docs/blob/master/kronos/ibm-integration.png?raw=true)
+![](https://github.com/arrow-acs/moonstone-docs/blob/master/kronos/ibm-itegration.png?raw=true)
  
 ## Requirements
 * IBM Bluemix Account
