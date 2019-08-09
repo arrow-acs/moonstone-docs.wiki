@@ -43,9 +43,9 @@ Step 3. Connect Arrow Connect to IBM
 
 From the Arrow Connect portal:
 
-1. Click Configuration
-1. Next Click Settings
-1. Click IoT Configuration
+1. Click **Configuration**
+1. Next Click **Settings**
+1. Click IoT **Configuration**
 1. Select the IBM IoT radio button
 1. Plug the three strings from above into the matching text boxes
  
