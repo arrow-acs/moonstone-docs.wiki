@@ -78,8 +78,8 @@ The Device HID is a required field and must be included in each payload. The tim
 Example of a document
 
 {
-	"_|deviceHid" : "b35dbeccf8dab2aaae5e58bbee2405843f8c95c1",
-	"_|timestamp" : "1500617108052",
+	"\_|deviceHid" : "b35dbeccf8dab2aaae5e58bbee2405843f8c95c1",
+	"\_|timestamp" : "1500617108052",
 	"s|color" : "red",
 	"i|counter" : "1246",
 	"f|temperature" : "60.5",
