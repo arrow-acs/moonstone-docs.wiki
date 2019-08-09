@@ -47,7 +47,6 @@ From the Arrow Connect portal:
 1. Next Click **Settings**
 1. Click IoT **Configuration**
 1. Select the IBM IoT radio button
-1. Plug the three strings from above into the matching text boxes
  
 Click Test Connection, then look for a green "Success" message in the upper-right corner.
 If the connection was made, click Save. You should get another green success message in the upper-right corner.
