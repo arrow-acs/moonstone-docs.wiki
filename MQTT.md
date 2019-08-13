@@ -23,7 +23,7 @@ Example: 5501f50fdc62aee5d04dbd6a58b68b781ee2aaade8ad1eb24b1e4e77cb282ae2
 ### MQTT API (Single Mode)
 krs/tel/gts/<gatewayHid>
 
-`mosquitto_pub -v -h mqtt-a01.arrowconnect.io -u /pegasus:<gatewayHid>  -P <API Key> -t krs/tel/gts/<gatewayHid>`
+`mosquitto_sub -v -h mqtt-a01.arrowconnect.io -u /pegasus:<gatewayHid>  -P <API Key> -t krs/tel/gts/<gatewayHid>`
 
 ### MQTT API (Batch Mode)
 krs/tel/bat/gts/<gatewayHid>
